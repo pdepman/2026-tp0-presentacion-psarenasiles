@@ -13,7 +13,8 @@ El año pasado sacamos un álbum que se llama Bandadas, disponible en todas las 
 
 ---
 ### C'est moi:
-![](\Yo.jpeg)
+![](./Yo.jpeg)
+
 
 
 
